@@ -1,42 +1,65 @@
 # Darshit Portfolio
 
-Professional portfolio website for Darshit Rajyaguru, built to present WordPress expertise, client projects, and contribution credibility in a polished and responsive static site.
+Premium personal portfolio for **Darshit Rajyaguru** focused on:
 
-## Overview
+- WordPress Development
+- AI Engineering
+- WordPress.org Contributions
+- Real client project delivery
 
-This portfolio highlights:
+---
 
-- WordPress expert positioning with core contributor credibility
-- Custom WordPress development services and client-focused messaging
-- Featured projects and detailed project case studies
-- Contact and profile links for client inquiries
-- Responsive layout with a mobile slide-in navigation menu
+## Latest Updates
+
+The portfolio has been upgraded with:
+
+- AI-focused positioning (GitHub Copilot, Codex, Claude AI workflows)
+- Updated experience and delivery metrics (6+ years, 50+ professional websites)
+- Extended WordPress core contribution journey through 7.2
+- Contributor badge redesign inspired by WordPress.org profile style
+- New featured projects added:
+  - Adoptify AI
+  - N+ Marketing Website (full redesign showcase)
+- Dedicated WordPress.org product showcase (themes + plugin)
+- Live WordPress.org product stats on projects page:
+  - Total downloads
+  - Active installs
+  - Latest version
+- Premium material-glass visual refinement across the site
+- Projects page optimized with a 3-column desktop layout and improved section spacing
+- Common, unified footer content across all pages
+
+---
 
 ## Pages
 
-- `index.html` - homepage, hero section, WordPress contribution trust section, featured work
-- `about.html` - professional summary, expertise, and strengths
-- `projects.html` - project showcase with popup details
-- `contact.html` - direct contact links and professional profiles
+- `index.html` — homepage, trust badges, featured projects, and featured WordPress.org themes
+- `about.html` — background, expertise, and WordPress + AI engineering strengths
+- `projects.html` — project case studies, popups, and live WordPress.org product cards
+- `contact.html` — direct channels for project discussions and collaboration
 
-## Design Improvements Included
+---
 
-- modern premium visual layout
-- stronger personal branding and positioning
-- better typography and spacing
-- improved card and grid alignment
-- responsive mobile and tablet navigation
-- WordPress ecosystem trust section with earned contribution badges
-
-## Tech
+## Tech Stack
 
 - HTML5
 - CSS3
-- vanilla JavaScript
-- AOS animation library
+- Vanilla JavaScript
+- AOS (Animate On Scroll)
+- WordPress.org public APIs (for live product metrics)
+
+---
+
+## Highlights
+
+- SEO-focused content and metadata improvements
+- Responsive and alignment-safe layout updates
+- Popup-based project storytelling
+- Glassmorphism-inspired premium UI
+- WordPress.org profile-driven credibility section
+
+---
 
 ## Live Portfolio
-
-Portfolio URL:
 
 `https://darshitrajyaguru.github.io/Darshit-Portfolio/`
