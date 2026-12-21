@@ -688,24 +688,25 @@ img {
 
 .badge-list {
   display: grid;
-  grid-template-columns: repeat(2, minmax(180px, 1fr));
-  gap: 0.75rem;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 0.8rem;
   margin-top: 1rem;
+  align-items: stretch;
 }
 
 .medal {
-  display: grid;
-  grid-template-columns: 2rem minmax(0, 1fr) 2.2rem;
+  display: flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.5rem 0.55rem;
+  gap: 0.55rem;
+  padding: 0.58rem 0.62rem;
   border-radius: 12px;
   border: 1px solid var(--glass-border);
   color: #f5ecd9;
-  font-size: 0.8rem;
-  line-height: 1.2;
+  font-size: 0.82rem;
+  line-height: 1.25;
   background: linear-gradient(150deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.02));
   min-width: 0;
+  min-height: 2.8rem;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
 }
 
@@ -722,24 +723,36 @@ img {
 }
 
 .medal .mi.dashicons {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0;
+  line-height: 1;
+}
+
+.medal .mi.dashicons::before {
   font-size: 1rem;
   line-height: 1;
 }
 
 .medal .mn {
+  flex: 1 1 auto;
   color: #f7efdf;
   min-width: 0;
+  line-height: 1.24;
   word-break: normal;
-  overflow-wrap: normal;
+  overflow-wrap: anywhere;
 }
 
 .medal .myear {
+  margin-left: auto;
+  flex: 0 0 auto;
   color: #dcc8a2;
   font-size: 0.72rem;
   font-weight: 600;
-  justify-self: end;
   text-align: right;
   white-space: nowrap;
+  opacity: 0.9;
 }
 
 .badge-core-ai-contributor .mi,
@@ -974,6 +987,12 @@ img {
   margin-bottom: 1.7rem;
 }
 
+@media (max-width: 1160px) {
+  .badge-list {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 900px) {
   .footer-card,
   .section-heading,
@@ -1078,8 +1097,11 @@ img {
   }
 
   .trust-grid,
-  .badge-list,
   .trust-points {
+    grid-template-columns: 1fr;
+  }
+
+  .badge-list {
     grid-template-columns: 1fr;
   }
 
