@@ -166,15 +166,55 @@
       </div>
     </footer>
   </div>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
 
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script>
     AOS.init({ duration: 900, once: true, offset: 60 });
 
     document.addEventListener("DOMContentLoaded", function () {
+      const siteHeader = document.querySelector(".site-header");
       const toggle = document.querySelector(".menu-toggle");
       const nav = document.querySelector(".nav-links");
       const overlay = document.querySelector(".menu-overlay");
+      const backToTopButton = document.querySelector(".back-to-top");
+
+      function toggleHeaderCompact() {
+        if (!siteHeader) {
+          return;
+        }
+        if (window.pageYOffset > 30) {
+          siteHeader.classList.add("is-compact");
+          return;
+        }
+        siteHeader.classList.remove("is-compact");
+      }
+
+      function toggleBackToTop() {
+        if (!backToTopButton) {
+          return;
+        }
+        if (window.pageYOffset > 420) {
+          backToTopButton.classList.add("is-visible");
+          return;
+        }
+        backToTopButton.classList.remove("is-visible");
+      }
+
+      function handleScroll() {
+        toggleHeaderCompact();
+        toggleBackToTop();
+      }
+
+      window.addEventListener("scroll", handleScroll, { passive: true });
+
+      if (backToTopButton) {
+        backToTopButton.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      handleScroll();
 
       if (!toggle || !nav || !overlay) {
         return;

@@ -28,6 +28,10 @@ The portfolio has been upgraded with:
 - Premium material-glass visual refinement across the site
 - Projects page optimized with a 3-column desktop layout and improved section spacing
 - Common, unified footer content across all pages
+- Reduced and rebalanced H1 typography across pages for cleaner readability
+- Improved grid/card alignment to keep headings and content visually consistent
+- Sticky compact header with smooth shrink-on-scroll behavior
+- Floating Back-to-Top button with smooth scrolling support
 
 ---
 
