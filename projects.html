@@ -64,15 +64,16 @@
 
       <section class="content-section">
         <div class="container">
-          <div class="projects-grid">
-            <article class="project-card" data-aos="fade-up">
-              <img src="assets/images/Nplus-Marketing-Redesign.png" alt="N+ Marketing Website Redesign" loading="lazy" decoding="async">
-              <div class="project-body">
-                <h3>N+ Marketing Website</h3>
-                <p class="project-meta">Complete website and content redesign with modern UI, stronger messaging flow, and conversion-focused user journeys for course and product discovery.</p>
-                <a href="#" class="view-details" data-target="popup9">View Details</a>
-              </div>
-            </article>
+          <div class="pagination-wrapper" id="projects-pagination-wrapper">
+            <div class="projects-grid" id="projects-grid">
+              <article class="project-card" data-aos="fade-up">
+                <img src="assets/images/Nplus-Marketing-Redesign.png" alt="N+ Marketing Website Redesign" loading="lazy" decoding="async">
+                <div class="project-body">
+                  <h3>N+ Marketing Website</h3>
+                  <p class="project-meta">Complete website and content redesign with modern UI, stronger messaging flow, and conversion-focused user journeys for course and product discovery.</p>
+                  <a href="#" class="view-details" data-target="popup9">View Details</a>
+                </div>
+              </article>
           
             <article class="project-card" data-aos="fade-up" data-aos-delay="40">
               <img src="assets/images/AiCertsStore.png" alt="AiCerts Store Site" loading="lazy" decoding="async">
@@ -161,6 +162,40 @@
                 <a href="#" class="view-details" data-target="popup8">View Details</a>
               </div>
             </article>
+
+            <article class="project-card" data-aos="fade-up">
+              <img src="assets/images/Sarder-AI.png" alt="Sarder AI - Global AI Readiness Company" loading="lazy" decoding="async">
+              <div class="project-body">
+                <h3>Sarder AI</h3>
+                <p class="project-meta">Global AI readiness ecosystem platform with enterprise messaging, scalable content architecture, and outcome-driven user journeys for skill verification and adoption.</p>
+                <a href="#" class="view-details" data-target="popup16">View Details</a>
+              </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="40">
+              <img src="assets/images/AICERTs-Main.png" alt="AI CERTs - Role-Based AI Certifications" loading="lazy" decoding="async">
+              <div class="project-body">
+                <h3>AI CERTs Main Platform</h3>
+                <p class="project-meta">Role-based AI certification platform connecting learners with 70+ globally recognized certifications, 300+ training partners, and verified credential verification system.</p>
+                <a href="#" class="view-details" data-target="popup17">View Details</a>
+              </div>
+            </article>
+            </div>
+            
+            <!-- Pagination Controls -->
+            <div class="pagination-container" id="pagination-controls">
+              <div class="pagination-info">
+                <span id="pagination-info-text">Page <span id="current-page">1</span> of <span id="total-pages">3</span></span>
+              </div>
+              <div class="pagination-buttons">
+                <button class="pagination-btn" id="prev-btn" onclick="prevPage()">← Previous</button>
+                <button class="pagination-btn" id="next-btn" onclick="nextPage()">Next →</button>
+              </div>
+            </div>
+            
+            <div class="projects-loading" id="projects-loading">
+              <span>Loading projects...</span>
+            </div>
           </div>
         </div>
         <div class="container products-showcase">
@@ -501,6 +536,70 @@
             </ul>
           </div>
         </div>
+        <div id="popup16" class="popup" aria-hidden="true">
+          <div class="popup-content">
+            <button class="close" type="button" aria-label="Close popup">&times;</button>
+            <h2>Sarder AI - Global AI Readiness Company</h2>
+            <p><strong>Website:</strong> <a href="https://www.sarder.ai/" target="_blank" rel="noopener noreferrer">sarder.ai</a></p>
+        
+            <p>Sarder is a global AI readiness company operating a comprehensive ecosystem to help individuals, enterprises, and governments transition from AI awareness to measurable execution and transformation.</p>
+        
+            <p>I delivered a scalable enterprise platform that communicates complex AI readiness frameworks through clear messaging hierarchy, outcome-driven user journeys, and conversion-focused content architecture. The site showcases the full Sarder ecosystem—from upskilling and certification through adoption and verification—enabling visitors to understand and engage with their AI transformation journey.</p>
+        
+            <ul>
+              <li>Global ecosystem platform supporting 1 billion learner initiative</li>
+              <li>Enterprise-focused messaging with clear capability progression</li>
+              <li>Scalable content architecture for ecosystem partner integration</li>
+              <li>Outcome-driven user journeys from awareness to execution</li>
+              <li>Responsive, performance-optimized front-end implementation</li>
+              <li>Partner and vendor network management sections</li>
+              <li>Conversion-focused CTAs aligned with readiness stages</li>
+              <li>Fully responsive design with modern UI consistency</li>
+              <li>Integration with Sarder ecosystem brands (AI CERTs, N+, Adoptify AI, NetCom Learning, AI Labs 365, Sarder Foundation, Sarder TV)</li>
+            </ul>
+        
+            <p><strong>Key Stats:</strong></p>
+            <ul>
+              <li>Trusted by 80% of Fortune 100 companies</li>
+              <li>40,000+ organizations empowered globally</li>
+              <li>100,000+ verifiable credentials issued</li>
+              <li>96% learner recommendation rate</li>
+              <li>30+ global languages supported</li>
+            </ul>
+          </div>
+        </div>
+        <div id="popup17" class="popup" aria-hidden="true">
+          <div class="popup-content">
+            <button class="close" type="button" aria-label="Close popup">&times;</button>
+            <h2>AI CERTs - Role-Based AI Certifications Platform</h2>
+            <p><strong>Website:</strong> <a href="https://www.aicerts.ai/" target="_blank" rel="noopener noreferrer">aicerts.ai</a></p>
+        
+            <p>AI CERTs is the global authority on role-based AI certifications, providing professionals, businesses, and training partners with structured, verified credentials that validate real AI capability across 70+ role-focused certification programs.</p>
+        
+            <p>I implemented a comprehensive platform that combines clear certification pathways, partner ecosystem management, and learner-centric design. The site showcases the certification journey from assessment through verification, with intuitive navigation across 11 certification domains, partner directories, and outcome-driven messaging that positions AI CERTs as the trusted validator of AI readiness in the enterprise and professional development space.</p>
+        
+            <ul>
+              <li>70+ role-based AI certifications across 11 domains</li>
+              <li>Role assessment and personalized learning pathway recommendations</li>
+              <li>300+ authorized training partners globally</li>
+              <li>Partner directory and certification delivery network</li>
+              <li>Digital credential verification and LinkedIn integration</li>
+              <li>Certification domains including: Essentials, Business, Executive, Security, Cloud, Development, Specialization, Healthcare, Data & Robotics, Learning & Education, Design & Creative</li>
+              <li>Conversion-driven certification discovery experience</li>
+              <li>Responsive design with intuitive certification browsing</li>
+              <li>Integration with Certs 365 credential verification system</li>
+            </ul>
+        
+            <p><strong>Key Impact Metrics:</strong></p>
+            <ul>
+              <li>1M+ learners associated with AI CERTs platform</li>
+              <li>300+ global training partners</li>
+              <li>90+ countries represented</li>
+              <li>70+ role-based certifications available</li>
+              <li>Trusted by top organizations globally</li>
+            </ul>
+          </div>
+        </div>
       </section>
     </main>
 
@@ -520,6 +619,7 @@
   <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
 
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="assets/js/pagination.js"></script>
   <script>
     AOS.init({ duration: 900, once: true, offset: 60 });
 
